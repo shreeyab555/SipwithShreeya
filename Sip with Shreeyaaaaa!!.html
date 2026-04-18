@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)file:///Users/shreeyabhandari/SIPWITHSHREEYA%3C3.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sip with Shreeyaaaaa!!</title>
+<link href="./Sip with Shreeyaaaaa!!_files/css2" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f5eadf;--bg2:#efe0d1;--bg3:#e6d2c0;
+  --s1:#fff9f4;--s2:#f5e8db;--s3:#ead8c9;
+  --gold:#9b6b43;--goldsft:#bb8a61;
+  --cream:#4b3221;--creamdim:#6c4d37;--creamfaint:#8f6d53;
+  --bow:#b7845f;--bowhi:#8f6243;--bowlite:#c99a75;
+  --border:rgba(155,107,67,0.16);--borderhi:rgba(143,98,67,0.35);
+  --shadow:0 18px 40px rgba(114,83,58,0.10);
+  --shadow-soft:0 10px 24px rgba(114,83,58,0.07);
+}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(circle at top, #fffaf5 0%, var(--bg) 42%, #ead8c8 100%);color:var(--cream);font-family:'Jost',sans-serif;font-weight:300;min-height:100vh;overflow-x:hidden}
+
+/* ═══ TICKERS ═══ */
+.ticker-wrap{width:100%;overflow:hidden;padding:9px 0;z-index:100}
+.t1{background:linear-gradient(90deg,#5C2A10,#7A3818,#9B4A22,#7A3818,#5C2A10);border-bottom:1px solid rgba(191,132,56,0.25);position:sticky;top:0}
+.t2{background:var(--s1);border-bottom:1px solid var(--border)}
+.ticker-track{display:flex;width:max-content}
+.t1 .ticker-track{animation:tick1 38s linear infinite}
+.t2 .ticker-track{animation:tick2 60s linear infinite}
+.ticker-track span{font-family:'Jost',sans-serif;white-space:nowrap;padding:0 1.6rem}
+.t1 .ticker-track span{font-size:10.5px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#F2D9B8}
+.t2 .ticker-track span{font-size:11px;font-weight:300;letter-spacing:0.06em;color:var(--creamdim);font-style:italic}
+.t1 .ticker-track span::after{content:' 🎀 ';opacity:0.8}
+.t2 .ticker-track span::after{content:' · '}
+@keyframes tick1{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@keyframes tick2{0%{transform:translateX(-50%)}100%{transform:translateX(0)}}
+
+/* ═══ LAYOUT ═══ */
+.wrapper{max-width:980px;margin:0 auto;padding:0 1.4rem 6rem}
+
+/* ═══ HERO ═══ */
+.hero{padding:3.4rem 2rem 2.4rem;border:1px solid var(--border);border-radius:30px;background:linear-gradient(135deg, rgba(255,255,255,.78), rgba(245,232,219,.92));backdrop-filter:blur(10px);box-shadow:var(--shadow);margin:2rem 0 2.8rem;animation:fadeUp .7s ease both;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;top:-30px;right:-20px;width:260px;height:260px;background:radial-gradient(circle,rgba(183,132,95,0.22),transparent 70%);pointer-events:none}
+.eyebrow{display:flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.9rem;font-weight:500}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(50px,9.5vw,82px);font-weight:300;line-height:1.0;color:var(--cream);margin-bottom:1.1rem}
+.hero h1 em{font-style:italic;color:var(--goldsft)}
+.hero h1 .bang{color:var(--bowhi)}
+.hero-desc{font-size:15px;color:var(--creamdim);line-height:1.82;max-width:520px}
+.hero-desc strong{font-weight:500;color:var(--goldsft)}
+.hero-tagline{margin-top:.7rem;font-style:italic;color:var(--creamfaint);font-size:13.5px;display:flex;align-items:center;gap:6px}
+
+/* ═══ MOOD SECTION ═══ */
+.mood-section{background:linear-gradient(180deg, rgba(255,255,255,.82), rgba(245,232,219,.88));border:1px solid var(--border);border-radius:28px;padding:2.2rem 2rem;margin-bottom:3rem;animation:fadeUp .7s .1s ease both;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.mood-section::before{content:'';position:absolute;top:-40px;right:-40px;width:200px;height:200px;background:radial-gradient(circle,rgba(122,56,24,0.15),transparent 70%);pointer-events:none}
+.mood-head{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:400;font-style:italic;color:var(--cream);margin-bottom:.3rem;display:flex;align-items:center;gap:10px}
+.mood-sub{font-size:13px;color:var(--creamfaint);margin-bottom:1.4rem;line-height:1.6}
+.mood-sub em{color:var(--goldsft);font-style:italic}
+
+.moods-grid{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1.6rem}
+.mbtn{padding:9px 16px;border-radius:30px;font-family:'Jost',sans-serif;font-size:12.5px;font-weight:400;background:var(--bg3);border:1px solid var(--border);color:var(--creamdim);cursor:pointer;transition:all .2s}
+.mbtn:hover{border-color:var(--gold);color:var(--goldsft)}
+.mbtn.on{background:var(--bow);border-color:var(--bowhi);color:#fff9f4;font-weight:600}
+
+.flabel{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.7rem}
+.store-chips{display:flex;gap:8px;margin-bottom:1.5rem;flex-wrap:wrap}
+.schip{padding:8px 22px;border-radius:30px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;background:var(--bg3);border:1px solid var(--border);color:var(--creamdim);cursor:pointer;transition:all .2s}
+.schip:hover{border-color:var(--borderhi);color:var(--cream)}
+.schip.on{background:var(--gold);border-color:var(--gold);color:#fffaf6;font-weight:700}
+
+.apply-btn{width:100%;padding:15px;border-radius:16px;background:linear-gradient(135deg,var(--bow),var(--bowhi));border:none;color:#fff9f4;font-family:'Jost',sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:opacity .2s,transform .15s;box-shadow:0 14px 26px rgba(143,98,67,.22)}
+.apply-btn:hover{opacity:.88;transform:translateY(-1px)}
+.apply-btn:active{transform:scale(.98)}
+
+/* ═══ RESULTS ═══ */
+.results-area{display:none;margin-top:1.6rem}
+.results-area.show{display:block}
+.rcard{background:rgba(255,255,255,.78);border:1px solid var(--borderhi);border-radius:22px;padding:1.4rem 1.5rem;margin-bottom:12px;animation:popIn .35s cubic-bezier(.34,1.56,.64,1) both;position:relative;overflow:hidden;box-shadow:var(--shadow-soft)}
+.rcard::after{content:'';position:absolute;top:0;right:0;width:90px;height:90px;background:radial-gradient(circle at top right,rgba(122,56,24,0.12),transparent 70%);pointer-events:none}
+.rcard-store{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:5px;display:flex;align-items:center;gap:5px}
+.rcard-name{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500;color:var(--cream);margin-bottom:4px;line-height:1.2}
+.rcard-custom{font-size:11.5px;font-style:italic;color:var(--creamfaint);margin-bottom:12px}
+.rcard-note{font-size:13.5px;color:var(--creamdim);line-height:1.75;border-top:1px solid var(--border);padding-top:12px}
+.rcard-note::before{content:'"';font-family:'Cormorant Garamond',serif;font-size:28px;line-height:0;vertical-align:-8px;color:var(--bowhi);margin-right:3px}
+.no-match{text-align:center;padding:1.2rem;color:var(--creamfaint);font-style:italic;font-size:14px}
+@keyframes popIn{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}
+
+/* ═══ BROWSE SECTION ═══ */
+.browse-head{margin-bottom:1.8rem;animation:fadeUp .6s .2s ease both;opacity:0;animation-fill-mode:both}
+.browse-title{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:400;font-style:italic;color:var(--cream);display:flex;align-items:center;gap:10px}
+.browse-sub{font-size:12px;color:var(--creamfaint);margin-top:3px;letter-spacing:.03em}
+
+.store-tabs{display:flex;border-bottom:1px solid var(--border);margin-bottom:2.4rem}
+.stab{padding:.75rem 1.6rem;font-family:'Jost',sans-serif;font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--creamfaint);background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;transition:all .2s;display:flex;align-items:center;gap:6px}
+.stab:hover{color:var(--goldsft)}
+.stab.on{color:var(--gold);border-bottom-color:var(--gold)}
+
+/* ═══ SEC LABELS ═══ */
+.sec{display:flex;align-items:center;gap:10px;margin-bottom:1.1rem;margin-top:.2rem}
+.sec span{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:5px}
+.sec::after{content:'';flex:1;height:1px;background:var(--border)}
+
+/* ═══ FRIEND TIP ═══ */
+.ftip{background:rgba(255,255,255,.72);border:1px solid var(--border);border-left:4px solid var(--bowhi);border-radius:18px;padding:1rem 1.2rem;margin-bottom:1.4rem;font-size:13px;color:var(--creamdim);line-height:1.7;font-style:italic;display:flex;align-items:flex-start;gap:10px;box-shadow:var(--shadow-soft)}
+.ftip-icon{flex-shrink:0;font-size:15px;margin-top:2px}
+
+/* ═══ CARDS ═══ */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:14px;margin-bottom:2.8rem}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.84), rgba(245,232,219,.90));border:1px solid var(--border);border-radius:22px;padding:1.35rem 1.3rem 1.2rem;transition:border-color .2s,transform .2s,background .2s,box-shadow .2s;animation:fadeUp .5s ease both;position:relative;overflow:hidden;box-shadow:var(--shadow-soft)}
+.card::after{content:'';position:absolute;bottom:0;right:0;width:90px;height:90px;background:radial-gradient(circle at bottom right,rgba(122,56,24,0.08),transparent 70%);pointer-events:none}
+.card:hover{border-color:var(--borderhi);background:var(--s2);transform:translateY(-5px);box-shadow:var(--shadow)}
+.cbowdeco{position:absolute;top:-1px;right:12px;opacity:.5}
+.ctop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:7px}
+.dname{font-family:'Cormorant Garamond',serif;font-size:17.5px;font-weight:500;color:var(--cream);line-height:1.25;flex:1}
+.vtag{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.vi{background:rgba(22,130,96,.2);color:#68C4A0;border:1px solid rgba(22,130,96,.22)}
+.vm{background:rgba(185,130,56,.2);color:#D4A060;border:1px solid rgba(185,130,56,.22)}
+.vs{background:rgba(165,58,95,.2);color:#D07A9A;border:1px solid rgba(165,58,95,.2)}
+.vr{background:rgba(46,116,196,.15);color:#78AADC;border:1px solid rgba(46,116,196,.18)}
+.vf{background:rgba(155,68,28,.25);color:#D0805A;border:1px solid rgba(155,68,28,.25)}
+.vsp{background:rgba(115,85,195,.18);color:#A498DC;border:1px solid rgba(115,85,195,.2)}
+.vb{background:rgba(80,50,20,.4);color:var(--goldsft);border:1px solid rgba(191,132,56,.25)}
+.ccustom{font-size:11.5px;font-style:italic;color:var(--creamfaint);margin-bottom:10px;line-height:1.5}
+.cnote{font-size:13px;color:var(--creamdim);line-height:1.68;border-top:1px solid var(--border);padding-top:10px}
+.cnote::before{content:'"';font-family:'Cormorant Garamond',serif;font-size:22px;line-height:0;vertical-align:-5px;color:var(--bowhi);margin-right:2px}
+
+.panel{display:none}
+.panel.on{display:block;animation:fadeUp .4s ease both}
+
+/* ═══ FOOTER ═══ */
+.footer{margin-top:3.5rem;padding:2rem 1rem 0;border-top:1px solid var(--border);text-align:center;font-size:12px;color:var(--creamfaint);letter-spacing:.07em;line-height:2.2}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.card:nth-child(1){animation-delay:.04s}.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.12s}
+.card:nth-child(4){animation-delay:.16s}.card:nth-child(5){animation-delay:.20s}.card:nth-child(6){animation-delay:.24s}
+.card:nth-child(7){animation-delay:.28s}.card:nth-child(8){animation-delay:.32s}.card:nth-child(9){animation-delay:.36s}
+
+@media(max-width:540px){.cgrid{grid-template-columns:1fr}.hero h1{font-size:44px}.mood-section{padding:1.5rem 1.2rem}.stab{padding:.7rem 1rem;font-size:11px}}
+</style>
+</head>
+<body>
+<div style="position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(rgba(155,107,67,.05) 1px, transparent 1px);background-size:22px 22px;opacity:.35;z-index:-1"></div>
+
+<!-- TICKER 1 — personality -->
+<div class="ticker-wrap t1">
+  <div class="ticker-track">
+    <span>sip with shreeyaaaaa</span><span>always iced always right</span><span>bitter &amp; sweet just like me</span>
+    <span>i got your back at the register</span><span>oat milk is the only milk</span><span>tell them exactly what i say</span>
+    <span>the matcha order is non-negotiable</span><span>sbux or dunkin both are valid</span><span>extra shot no discussion</span>
+    <span>coffee is a personality trait</span><span>screenshot this page bestie</span><span>light ice always</span>
+    <span>sip with shreeyaaaaa</span><span>always iced always right</span><span>bitter &amp; sweet just like me</span>
+    <span>i got your back at the register</span><span>oat milk is the only milk</span><span>tell them exactly what i say</span>
+    <span>the matcha order is non-negotiable</span><span>sbux or dunkin both are valid</span><span>extra shot no discussion</span>
+    <span>coffee is a personality trait</span><span>screenshot this page bestie</span><span>light ice always</span>
+  </div>
+</div>
+
+<!-- TICKER 2 — menu items -->
+<div class="ticker-wrap t2">
+  <div class="ticker-track">
+    <span>brown sugar oat shaken espresso</span><span>iced caramel macchiato upside down</span>
+    <span>matcha w/ strawberry cold foam coconut milk vanilla</span><span>hazelnut oat iced latte one pump only</span>
+    <span>peach iced green tea no classic syrup</span><span>vanilla sweet cream cold brew</span>
+    <span>midnight roast dunkin oat milk</span><span>butter pecan swirl latte</span>
+    <span>mango dragonfruit lemonade refresher</span><span>pumpkin spice iced oat half pump</span>
+    <span>dark roast americano 3 shots</span><span>coconut refresher light ice</span>
+    <span>strawberry açaí lemonade base</span><span>dirty chai latte oat milk</span>
+    <span>caramel iced coffee dunkin oat milk</span><span>apple crisp oat macchiato iced</span>
+    <span>french vanilla swirl dunkin</span><span>peach passion fruit refresher</span>
+    <span>iced white chocolate mocha 2 pumps</span><span>brown sugar cold brew</span>
+    <span>pink drink coconut milk</span><span>hazelnut hot dunkin slow mornings only</span>
+    <span>brown sugar oat shaken espresso</span><span>iced caramel macchiato upside down</span>
+    <span>matcha w/ strawberry cold foam coconut milk vanilla</span><span>hazelnut oat iced latte one pump only</span>
+    <span>peach iced green tea no classic syrup</span><span>vanilla sweet cream cold brew</span>
+    <span>midnight roast dunkin oat milk</span><span>butter pecan swirl latte</span>
+    <span>mango dragonfruit lemonade refresher</span><span>pumpkin spice iced oat half pump</span>
+    <span>dark roast americano 3 shots</span><span>coconut refresher light ice</span>
+    <span>strawberry açaí lemonade base</span><span>dirty chai latte oat milk</span>
+    <span>caramel iced coffee dunkin oat milk</span><span>apple crisp oat macchiato iced</span>
+    <span>french vanilla swirl dunkin</span><span>peach passion fruit refresher</span>
+    <span>iced white chocolate mocha 2 pumps</span><span>brown sugar cold brew</span>
+    <span>pink drink coconut milk</span><span>hazelnut hot dunkin slow mornings only</span>
+  </div>
+</div>
+
+<div class="wrapper">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="eyebrow">
+    <svg width="26" height="16" viewBox="0 0 26 16" fill="none"><ellipse cx="6.5" cy="8" rx="6" ry="3.8" fill="#7A3818" opacity=".9"></ellipse><ellipse cx="19.5" cy="8" rx="6" ry="3.8" fill="#7A3818" opacity=".9"></ellipse><ellipse cx="13" cy="8" rx="2.5" ry="2.5" fill="#9B4A22"></ellipse><path d="M6.5 8 Q13 5 19.5 8" stroke="#C0622A" stroke-width=".7" fill="none" opacity=".5"></path><path d="M6.5 8 Q13 11 19.5 8" stroke="#C0622A" stroke-width=".7" fill="none" opacity=".5"></path></svg>
+    a curated guide by yours truly ☕
+    <svg width="26" height="16" viewBox="0 0 26 16" fill="none"><ellipse cx="6.5" cy="8" rx="6" ry="3.8" fill="#7A3818" opacity=".9"></ellipse><ellipse cx="19.5" cy="8" rx="6" ry="3.8" fill="#7A3818" opacity=".9"></ellipse><ellipse cx="13" cy="8" rx="2.5" ry="2.5" fill="#9B4A22"></ellipse></svg>
+  </div>
+  <h1>Sip with <em>Shreeyaaaaa</em><span class="bang">!!</span></h1>
+  <p class="hero-desc">
+    I'm a <strong>bitter &amp; sweet girlie</strong> — always iced, never basic, genuinely obsessed with getting the order right.
+    Every drink here is something I've ordered with my whole chest. I wrote the exact customization, the exact vibe, and exactly when to get it.
+    <span class="hero-tagline">
+      <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.5" fill="#7A3818" opacity=".85"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.5" fill="#7A3818" opacity=".85"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>
+      think of this as a text from me — i got you at the register, bestie. 🤎
+    </span>
+  </p>
+</header>
+
+<!-- ══════ MOOD CHOOSER ══════ -->
+<section class="mood-section">
+  <div class="mood-head">
+    bestie, how are you feeling?
+    <svg width="34" height="21" viewBox="0 0 34 21" fill="none"><ellipse cx="8.5" cy="10.5" rx="8" ry="5" fill="#7A3818" opacity=".85"></ellipse><ellipse cx="25.5" cy="10.5" rx="8" ry="5" fill="#7A3818" opacity=".85"></ellipse><ellipse cx="17" cy="10.5" rx="3" ry="3" fill="#9B4A22"></ellipse><path d="M8.5 10.5 Q17 7 25.5 10.5" stroke="#C0622A" stroke-width=".8" fill="none" opacity=".5"></path><path d="M8.5 10.5 Q17 14 25.5 10.5" stroke="#C0622A" stroke-width=".8" fill="none" opacity=".5"></path><line x1="17" y1="13.5" x2="17" y2="21" stroke="#7A3818" stroke-width="1.2" opacity=".7"></line><line x1="14" y1="20" x2="20" y2="20" stroke="#7A3818" stroke-width="1.2" opacity=".7"></line></svg>
+  </div>
+  <p class="mood-sub">pick your vibe + your store and i'll show you exactly what to get. <em>no overthinking, i promise.</em></p>
+
+  <div class="moods-grid" id="moodBtns">
+    <button class="mbtn on" data-mood="all">🎀 show me everything</button>
+    <button class="mbtn" data-mood="tired">😴 so tired need caffeine NOW</button>
+    <button class="mbtn" data-mood="thirsty">🥤 actually really thirsty</button>
+    <button class="mbtn" data-mood="cozy">🧸 cozy slow morning</button>
+    <button class="mbtn" data-mood="sweet">🍬 craving something sweet</button>
+    <button class="mbtn" data-mood="fancy">✨ feeling myself today</button>
+    <button class="mbtn" data-mood="fall">🍂 full fall mode rn</button>
+    <button class="mbtn" data-mood="hot">🌞 literally melting outside</button>
+    <button class="mbtn" data-mood="treat">🎀 i deserve a treat</button>
+    <button class="mbtn" data-mood="sad">🫂 rough day, need comfort</button>
+    <button class="mbtn" data-mood="focus">📖 need to actually focus</button>
+    <button class="mbtn" data-mood="bold">🖤 bitter coffee girlie mode</button>
+  </div>
+
+  <p class="flabel">your store today</p>
+  <div class="store-chips" id="storeChips">
+    <button class="schip on" data-store="all">🎀 both</button>
+    <button class="schip" data-store="sbux">☕ Starbucks</button>
+    <button class="schip" data-store="dunk">🧡 Dunkin'</button>
+  </div>
+
+  <button class="apply-btn" onclick="applyFilter()">show me what to order →</button>
+
+  <div class="results-area" id="resultsArea">
+    <div id="resultCards"></div>
+  </div>
+</section>
+
+<!-- ══════ FULL MENU ══════ -->
+<div class="browse-head">
+  <div class="browse-title">
+    <svg width="26" height="16" viewBox="0 0 26 16" fill="none"><ellipse cx="6.5" cy="8" rx="6" ry="3.8" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="19.5" cy="8" rx="6" ry="3.8" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="13" cy="8" rx="2.5" ry="2.5" fill="#9B4A22"></ellipse></svg>
+    the full menu, my way
+  </div>
+  <div class="browse-sub">every drink i've tried — annotated with exactly how to order it</div>
+</div>
+
+<div class="store-tabs">
+  <button class="stab on" onclick="switchTab(&#39;sbux&#39;,this)">
+    <svg width="14" height="9" viewBox="0 0 14 9" fill="none"><ellipse cx="3.5" cy="4.5" rx="3.2" ry="2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="10.5" cy="4.5" rx="3.2" ry="2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="7" cy="4.5" rx="1.4" ry="1.4" fill="#9B4A22"></ellipse></svg>
+    Starbucks
+  </button>
+  <button class="stab" onclick="switchTab(&#39;dunk&#39;,this)">
+    <svg width="14" height="9" viewBox="0 0 14 9" fill="none"><ellipse cx="3.5" cy="4.5" rx="3.2" ry="2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="10.5" cy="4.5" rx="3.2" ry="2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="7" cy="4.5" rx="1.4" ry="1.4" fill="#9B4A22"></ellipse></svg>
+    Dunkin'
+  </button>
+</div>
+
+<!-- ─── STARBUCKS ─── -->
+<div class="panel on" id="sbux">
+  <div class="ftip"><span class="ftip-icon">🎀</span>these are my actual, real, everyday orders. i have the customizations memorized and after this page — so will you. screenshot it, send it to your group chat, use it freely. you're welcome.</div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>my usuals — always iced, no exceptions</span></div>
+  <div class="cgrid">
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Brown Sugar Oat Milk Shaken Espresso</div><span class="vtag vi">always iced</span></div>
+      <div class="ccustom">oat milk · extra shot · light ice · no classic syrup</div>
+      <div class="cnote">my ride or die. if you can't decide — it's this one, always. the brown sugar is sweet without being candy, extra shot means you'll actually function. i've ordered this in every emotional state and it has never let me down once.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Hazelnut Oat Iced Latte</div><span class="vtag vi">always iced</span></div>
+      <div class="ccustom">iced · oat milk · 1 pump hazelnut · no extra syrup</div>
+      <div class="cnote">nutty, a little toasty, still lets the coffee shine. one pump only — do not let them give you two, it'll taste fake and sweet in the wrong way. my "familiar but not boring" order. dependable like a really good friend.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Caramel Macchiato</div><span class="vtag vs">bitter + sweet</span></div>
+      <div class="ccustom">iced · oat milk · upside down · light caramel drizzle</div>
+      <div class="cnote">order it upside down so the espresso and caramel mix as you drink — completely changes it. classic for a reason. for days you want something that feels indulgent but you can still tell yourself it's just coffee.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Dark Roast Americano</div><span class="vtag vb">bold</span></div>
+      <div class="ccustom">iced · 3 shots · splash of oat milk · zero syrup</div>
+      <div class="cnote">when you need the coffee to actually do something. bold, dark, barely sweet — the oat milk just softens the edge. this is the "i mean business today" order. no games, no frills, just caffeine and intention.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Brown Sugar Cold Brew</div><span class="vtag vi">always iced</span></div>
+      <div class="ccustom">iced · oat milk · brown sugar syrup · extra cold brew</div>
+      <div class="cnote">if the shaken espresso is my everyday, this is my slow-sipping version. cold brew is smoother and less sharp — same energy, more chill. order when you want caffeine but you're not in a rush about it.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Dirty Chai Latte</div><span class="vtag vs">bitter + sweet</span></div>
+      <div class="ccustom">iced · oat milk · 2 pumps chai · add 1 espresso shot · light ice</div>
+      <div class="cnote">add an espresso shot and suddenly it's a dirty chai — which is 100% superior to a regular chai. spicy, warm-flavored, but iced. for when you want cozy vibes but you're not doing hot drinks today.</div>
+    </div>
+  </div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>THE matcha order — mine, exactly, word for word</span></div>
+  <div class="ftip"><span class="ftip-icon">✨</span>this is not just a matcha latte. this is a whole event. tell them every single word below — do not abbreviate, do not simplify. if the person behind you sighs, that's genuinely their problem.</div>
+  <div class="cgrid">
+    <div class="card" style="border-color:rgba(191,132,56,0.38)">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".7"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".7"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".8"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Matcha Latte with Strawberry Cold Foam</div><span class="vtag vsp">THE order ✦</span></div>
+      <div class="ccustom">coconut milk · 1 pump vanilla syrup · strawberry cold foam on top · light ice</div>
+      <div class="cnote">this one is mine. coconut milk makes it earthy and creamy, vanilla softens the bitterness perfectly, and the strawberry cold foam on top is the whole moment. it looks beautiful, it tastes like something you'd wait in a long line for. because you would.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Matcha Oat Latte</div><span class="vtag vi">always iced</span></div>
+      <div class="ccustom">oat milk · no syrup · light ice</div>
+      <div class="cnote">the simple version for low-maintenance days. earthy, clean, a little bitter, creamy from the oat milk. no sugar — let it be what it is. this is for when you love matcha and don't need it to be a whole production. still really good.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Matcha Lemonade</div><span class="vtag vs">bitter + sweet</span></div>
+      <div class="ccustom">lemonade base · light ice · no classic syrup</div>
+      <div class="cnote">tart, earthy, unexpectedly great. the lemonade cuts the matcha bitterness in the best way — more refreshing than the milk version. for when it's hot and you want matcha but also need something bright and zingy.</div>
+    </div>
+  </div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>refreshers — serious thirst &amp; hot weather emergencies only</span></div>
+  <div class="ftip"><span class="ftip-icon">🥤</span>i don't get these casually. these are for when it's actually hot or you're genuinely thirsty. they're not coffee — they're survival drinks. treat them accordingly.</div>
+  <div class="cgrid">
+    <div class="card">
+      <div class="ctop"><div class="dname">Peach Iced Green Tea</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">no classic syrup · light ice · add lemonade for kick</div>
+      <div class="cnote">crisp, peachy, not sweet — this will actually quench you unlike the dessert drinks that make you want more. add lemonade for extra bite. order this when you're genuinely overheating, not just a little warm.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Mango Dragonfruit Lemonade Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">lemonade base · light ice · no extra syrup</div>
+      <div class="cnote">pretty and functional. the lemonade base is tarter and way more satisfying on a hot day. fruity and bright without feeling heavy. order when you need something that looks as good as it tastes.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Strawberry Açaí Lemonade Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">lemonade base · light ice · no classic syrup</div>
+      <div class="cnote">most photogenic drink on the menu and it actually tastes good. without the extra syrup it's tart and refreshing instead of candy-sweet. for when it's aggressively hot and you need something that looks cute in your hand.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Pink Drink</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">coconut milk instead of water · light ice · no extra syrup</div>
+      <div class="cnote">iconic for a reason. coconut milk makes it creamy and tropical. a little sweet, a little floral, very pretty. the refresher for when you want vibes AND hydration. the one that photographs well and tastes even better.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Kiwi Starfruit Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">coconut milk · light ice · no classic syrup</div>
+      <div class="cnote">the underdog refresher that nobody talks about but should. bright, tropical, a little tart. coconut milk makes it creamy and dreamy. try this when you're bored of the usual suspects and want something different.</div>
+    </div>
+  </div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>seasonal &amp; situational picks</span></div>
+  <div class="cgrid">
+    <div class="card">
+      <div class="ctop"><div class="dname">Pumpkin Spice Latte</div><span class="vtag vf">fall only</span></div>
+      <div class="ccustom">iced · oat milk · half pump pumpkin · no whip</div>
+      <div class="cnote">yes iced even in october and i will not apologize. half pump so it tastes like fall-flavored coffee not a yankee candle. for the first cool-ish day of the season when you need to feel something in your soul.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Iced Apple Crisp Oat Macchiato</div><span class="vtag vf">fall vibes</span></div>
+      <div class="ccustom">iced · oat milk · light apple drizzle · no extra syrup</div>
+      <div class="cnote">the fall sleeper pick. warm-spiced, apple-y, cozy but make it iced because we don't do hot unless forced. for when psl feels too predictable and you want the interesting fall drink at the table.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Vanilla Sweet Cream Cold Brew</div><span class="vtag vs">a little sweeter</span></div>
+      <div class="ccustom">light vanilla sweet cream · extra cold brew</div>
+      <div class="cnote">for when you want to feel a tiny bit fancy without overthinking it. the cold brew carries you and the sweet cream floats on top looking beautiful. the "leaning sweet today" order that never disappoints.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Iced White Chocolate Mocha</div><span class="vtag vs">a little sweeter</span></div>
+      <div class="ccustom">iced · oat milk · 2 pumps white mocha · light ice</div>
+      <div class="cnote">sweet, creamy, a little rich — but two pumps instead of the default keeps it from being too much. for when you want something that tastes like a dessert but is still technically coffee. treat yourself, seriously.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Iced Lavender Oat Latte</div><span class="vtag vsp">fancy pick</span></div>
+      <div class="ccustom">iced · oat milk · lavender syrup · light ice · 1 pump only</div>
+      <div class="cnote">floral, a little sweet, feels like a whole aesthetic. one pump only or it tastes like soap — trust me on this. order this when you're in a soft, dreamy mood and you want the drink to match the energy.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Hot Caramel Latte</div><span class="vtag vm">morning stretch</span></div>
+      <div class="ccustom">oat milk · 1 pump caramel · no whip</div>
+      <div class="cnote">my rare hot coffee order — cold weather, cozy mornings, and morning stretches only. warm, simple, zero drama. hold it with both hands, breathe, and don't rush anywhere for at least five minutes.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Hot Chai Tea Latte</div><span class="vtag vm">morning stretch</span></div>
+      <div class="ccustom">oat milk · no water · extra hot</div>
+      <div class="cnote">ask for no water — it makes it thicker and so much more flavorful. this is a tip i give freely to everyone i love. warm, spiced, cozy. for cold days when you want something comforting that isn't straight coffee.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── DUNKIN ─── -->
+<div class="panel" id="dunk">
+  <div class="ftip"><span class="ftip-icon">🧡</span>dunkin' is underrated and i will die on this hill. the coffee hits harder, it's cheaper, and honestly some of these slap just as hard as starbucks. give it a real chance before you judge.</div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>my usuals — always iced</span></div>
+  <div class="cgrid">
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Hazelnut Iced Coffee</div><span class="vtag vi">always iced</span></div>
+      <div class="ccustom">oat milk · 1 hazelnut swirl · light ice · medium roast</div>
+      <div class="cnote">dunkin's coffee hits harder and is less fussy than starbucks. the hazelnut swirl adds sweet-nutty depth without tasting fake. my "need coffee fast, no drama" dunkin order. quick, reliable, hits every single time.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Caramel Iced Coffee</div><span class="vtag vs">bitter + sweet</span></div>
+      <div class="ccustom">oat milk · 1 caramel swirl · no extra sugar · light ice</div>
+      <div class="cnote">dunkin's caramel is butterier than starbucks — it sits differently on the dark roast and it's genuinely really good. sweet but not syrupy. for when you want comfort in a cup and don't want to think too hard about it.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Midnight Roast Iced Coffee</div><span class="vtag vb">bold</span></div>
+      <div class="ccustom">oat milk · 1 sugar · extra ice</div>
+      <div class="cnote">dunkin's most underrated order. dark, smooth, cheaper than almost everything on this page — and just as good. what you order when you want real coffee without the ceremony or the price tag.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Matcha Latte</div><span class="vtag vi">always iced</span></div>
+      <div class="ccustom">oat milk · no extra syrup · light ice</div>
+      <div class="cnote">lighter and more approachable than starbucks. skip the added sugar — the oat milk sweetness is enough. good for when you want matcha energy without making it complicated that day.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Brown Sugar Oat Iced Latte</div><span class="vtag vs">bitter + sweet</span></div>
+      <div class="ccustom">iced · oat milk · brown sugar swirl · light ice</div>
+      <div class="cnote">dunkin's version of my sbux ride-or-die. slightly more caramel-y, less shaken, still really good. order this when you're at dunkin but craving that brown sugar sweetness you love.</div>
+    </div>
+    <div class="card">
+      <svg class="cbowdeco" width="24" height="15" viewBox="0 0 24 15" fill="none"><ellipse cx="6" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="18" cy="7.5" rx="5.5" ry="3.2" fill="#7A3818" opacity=".4"></ellipse><ellipse cx="12" cy="7.5" rx="2" ry="2" fill="#9B4A22" opacity=".5"></ellipse></svg>
+      <div class="ctop"><div class="dname">Iced Americano</div><span class="vtag vb">bold</span></div>
+      <div class="ccustom">iced · 3 shots · splash of oat milk · no syrup</div>
+      <div class="cnote">for when you mean business and don't need it to taste like a treat. bold, dark, barely anything sweet. dunkin's espresso is strong and this lets you actually taste it. the oat milk softens the edge, nothing more.</div>
+    </div>
+  </div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>refreshers — hot day &amp; serious thirst only</span></div>
+  <div class="cgrid">
+    <div class="card">
+      <div class="ctop"><div class="dname">Peach Passion Fruit Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">light ice · no added sugar</div>
+      <div class="cnote">hot-weather emergency drink. not for when it's just kinda warm — for when you are genuinely melting. fruity, a little floral, actually quenching. clean and does exactly what it says.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Strawberry Dragonfruit Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">coconut milk instead of water · light ice</div>
+      <div class="cnote">get it with coconut milk — non-negotiable, this is not a suggestion. it makes it creamy and tropical and way more interesting. tastes like summer decided to make a drink. you're welcome.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Coconut Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">light ice · no extra syrup</div>
+      <div class="cnote">understated and clean. beach in a cup with zero fuss. my "can't decide between refreshers" default — never disappoints, never overwhelms. just simple and good and genuinely refreshing.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Mango Pineapple Refresher</div><span class="vtag vr">refresher</span></div>
+      <div class="ccustom">light ice · coconut milk · no extra sugar</div>
+      <div class="cnote">tropical, bright, makes you feel like you're somewhere warm and not in a dunkin drive-thru. coconut milk makes it creamy. get this one in the peak of summer when you want maximum vacation energy.</div>
+    </div>
+  </div>
+
+  <div class="sec"><span><svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="12" cy="5" rx="3.6" ry="2.2" fill="#7A3818" opacity=".8"></ellipse><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"></ellipse></svg>seasonal &amp; situational picks</span></div>
+  <div class="cgrid">
+    <div class="card">
+      <div class="ctop"><div class="dname">Butter Pecan Swirl Iced Latte</div><span class="vtag vf">fall vibes</span></div>
+      <div class="ccustom">oat milk · 1 butter pecan swirl · light ice</div>
+      <div class="cnote">dunkin's fall hidden gem. toasty, buttery, slightly nutty — cozy but not predictable pumpkin. get this when everyone else is ordering psl and you want to be the one with the actually interesting fall drink.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">French Vanilla Swirl Iced Latte</div><span class="vtag vs">a little sweeter</span></div>
+      <div class="ccustom">oat milk · 1 pump vanilla swirl · light ice</div>
+      <div class="cnote">smooth, creamy, classic. for sweet days when you don't want complicated. also the best intro order if you're bringing someone new to dunkin — easy, crowd-pleasing, and reliably good.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Iced Cappuccino</div><span class="vtag vb">bold</span></div>
+      <div class="ccustom">iced · oat milk · no syrup · extra foam</div>
+      <div class="cnote">frothy, bold, more foam than expected and that's actually the point. feels more crafted than regular iced coffee. for when you want something bold but with a little more texture and character.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Signature Caramel Craze Latte</div><span class="vtag vs">a little sweeter</span></div>
+      <div class="ccustom">iced · oat milk · light caramel · skip the whip</div>
+      <div class="cnote">skip the whip and drizzle overload — just the base with light caramel and oat milk. indulgent without being overwhelming. for the days where you want something that feels like dessert but is still technically coffee.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Hot Hazelnut Coffee</div><span class="vtag vm">morning stretch</span></div>
+      <div class="ccustom">oat milk · 1 hazelnut swirl · medium roast</div>
+      <div class="cnote">my dunkin hot order — cold weather and slow cozy mornings only. warmer and less sharp than most places. this just tastes like a slow, quiet morning and sometimes that's exactly what you need.</div>
+    </div>
+    <div class="card">
+      <div class="ctop"><div class="dname">Hot Original Blend with Oat Milk</div><span class="vtag vm">morning stretch</span></div>
+      <div class="ccustom">oat milk · 1 sugar · no flavoring</div>
+      <div class="cnote">when all you want is simple, honest coffee — no swirl, no syrup, just dunkin's original blend with oat milk. for cold mornings when you don't want to think. coffee that tastes like coffee. nothing more, nothing less.</div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <svg width="36" height="22" viewBox="0 0 36 22" fill="none"><ellipse cx="9" cy="11" rx="8.5" ry="5.2" fill="#7A3818" opacity=".7"></ellipse><ellipse cx="27" cy="11" rx="8.5" ry="5.2" fill="#7A3818" opacity=".7"></ellipse><ellipse cx="18" cy="11" rx="3" ry="3" fill="#9B4A22" opacity=".8"></ellipse><line x1="18" y1="14" x2="18" y2="22" stroke="#7A3818" stroke-width="1.2" opacity=".6"></line><line x1="15" y1="21" x2="21" y2="21" stroke="#7A3818" stroke-width="1.2" opacity=".6"></line></svg>
+  made with love, oat milk &amp; way too much caffeine<br>
+  i got you, bestie. always. — shreeyaaaaa 🤎
+</footer>
+
+</div>
+
+<script>
+// ═══ FULL DRINK DATABASE ═══
+const DB = [
+  {store:'sbux',name:'Brown Sugar Oat Milk Shaken Espresso',custom:'oat milk · extra shot · light ice · no classic syrup',note:"my ride or die. if you can't decide — it's this one, always. the brown sugar is sweet without being candy and the extra shot means you'll actually function. i've ordered this in every emotional state and it has never once let me down.",moods:['all','tired','focus','bold','treat','fancy']},
+  {store:'sbux',name:'Hazelnut Oat Iced Latte',custom:'iced · oat milk · 1 pump hazelnut · no extra syrup',note:"nutty, toasty, still lets the coffee breathe. one pump only — don't let them give you two. my 'familiar but not boring' order. dependable like a good friend.",moods:['all','cozy','sweet','treat','tired']},
+  {store:'sbux',name:'Iced Caramel Macchiato',custom:'iced · oat milk · upside down · light caramel drizzle',note:"order it upside down — game changer. classic for a reason. for days you want something indulgent but you can still pretend it's just coffee.",moods:['all','sweet','treat','fancy','sad']},
+  {store:'sbux',name:'Iced Dark Roast Americano',custom:'iced · 3 shots · splash of oat milk · zero syrup',note:"when you need coffee to actually do something. bold, dark, barely sweet. the 'i mean business today' order. no games, just caffeine and intention.",moods:['all','tired','focus','bold']},
+  {store:'sbux',name:'Brown Sugar Cold Brew',custom:'iced · oat milk · brown sugar syrup · extra cold brew',note:"the slow-sipping version of my everyday. cold brew is smoother, less sharp — same energy, more chill. order when you want caffeine but you're not in a rush.",moods:['all','cozy','tired','focus','sweet']},
+  {store:'sbux',name:'Iced Dirty Chai Latte',custom:'iced · oat milk · 2 pumps chai · add 1 espresso shot · light ice',note:"add an espresso shot and it's a dirty chai — which is 100% superior. spicy, warm-flavored, iced. for when you want cozy vibes but you're not doing hot drinks today.",moods:['all','cozy','sweet','fancy','sad']},
+  {store:'sbux',name:'Iced Matcha w/ Strawberry Cold Foam',custom:'coconut milk · 1 pump vanilla · strawberry cold foam on top · light ice',note:"THE order. tell them every word — don't abbreviate. coconut milk, vanilla, strawberry cold foam on top. the most me drink on this page and it's perfect.",moods:['all','fancy','treat','sweet']},
+  {store:'sbux',name:'Iced Matcha Oat Latte',custom:'oat milk · no syrup · light ice',note:"the simple matcha for low-maintenance days. earthy, clean, creamy. no sugar — let it be bitter. for when you want matcha without the production. still really good.",moods:['all','cozy','focus','bold']},
+  {store:'sbux',name:'Iced Matcha Lemonade',custom:'lemonade base · light ice · no classic syrup',note:"tart, earthy, unexpectedly great. lemonade cuts the matcha bitterness perfectly. more refreshing than the milk version — great for hot days.",moods:['all','thirsty','hot','bold']},
+  {store:'sbux',name:'Peach Iced Green Tea',custom:'no classic syrup · light ice · add lemonade',note:"crisp, peachy, not sweet. will actually quench you. add lemonade for bite. order this when you're genuinely overheating, not just a little warm.",moods:['all','thirsty','hot']},
+  {store:'sbux',name:'Mango Dragonfruit Lemonade Refresher',custom:'lemonade base · light ice · no extra syrup',note:"pretty and functional. the lemonade base is tarter and more satisfying on a hot day. bright, fruity, doesn't make you feel heavier.",moods:['all','thirsty','hot','fancy']},
+  {store:'sbux',name:'Strawberry Açaí Lemonade Refresher',custom:'lemonade base · light ice · no classic syrup',note:"most photogenic drink and it actually tastes good. without extra syrup it's tart and refreshing not candy. for aggressively hot days.",moods:['all','thirsty','hot','fancy','treat']},
+  {store:'sbux',name:'Pink Drink',custom:'coconut milk · light ice · no extra syrup',note:"iconic for a reason. coconut milk makes it creamy and tropical. the refresher for when you want vibes AND hydration. photographs well and tastes better.",moods:['all','thirsty','hot','fancy','treat']},
+  {store:'sbux',name:'Kiwi Starfruit Refresher',custom:'coconut milk · light ice · no classic syrup',note:"the underdog refresher nobody talks about enough. bright, tropical, a little tart. coconut milk makes it dreamy. try when you're bored of the usual suspects.",moods:['all','thirsty','hot']},
+  {store:'sbux',name:'Pumpkin Spice Latte',custom:'iced · oat milk · half pump pumpkin · no whip',note:"yes iced even in october. half pump so it tastes like fall-flavored coffee not a candle. for the first cool-ish fall day when you need to feel something.",moods:['all','fall','cozy','sweet','sad']},
+  {store:'sbux',name:'Iced Apple Crisp Oat Macchiato',custom:'iced · oat milk · light apple drizzle',note:"fall sleeper pick. warm-spiced, apple-y, iced because we don't do hot unless forced. for when psl feels too predictable and you want the interesting fall order.",moods:['all','fall','sweet','fancy']},
+  {store:'sbux',name:'Vanilla Sweet Cream Cold Brew',custom:'light vanilla sweet cream · extra cold brew',note:"for when you want to feel fancy without overthinking. cold brew carries you, sweet cream floats on top. the 'leaning sweet today' order that never disappoints.",moods:['all','sweet','treat','fancy','sad']},
+  {store:'sbux',name:'Iced White Chocolate Mocha',custom:'iced · oat milk · 2 pumps white mocha · light ice',note:"sweet, creamy but the espresso keeps it from being too much. two pumps only. for when you want something that tastes like dessert but still need caffeine.",moods:['all','sweet','treat','sad']},
+  {store:'sbux',name:'Iced Lavender Oat Latte',custom:'iced · oat milk · 1 pump lavender · light ice',note:"floral, a little sweet, feels like a whole aesthetic. one pump only or it tastes like soap — trust me. for soft, dreamy days when you want the drink to match your energy.",moods:['all','fancy','treat','sweet']},
+  {store:'sbux',name:'Hot Caramel Latte',custom:'oat milk · 1 pump caramel · no whip',note:"my rare hot order. cold days and cozy mornings only. warm, simple, no drama. hold it with both hands and breathe. starbucks at its most comforting.",moods:['all','cozy','sad','morning']},
+  {store:'sbux',name:'Hot Chai Tea Latte',custom:'oat milk · no water · extra hot',note:"ask for no water — it makes it thicker and so much more flavorful. a tip i give freely to everyone i love. spiced, cozy, warm. for cold days when you want something comforting.",moods:['all','cozy','sad','morning']},
+  // DUNKIN
+  {store:'dunk',name:'Hazelnut Iced Coffee',custom:'oat milk · 1 hazelnut swirl · light ice · medium roast',note:"dunkin's coffee hits harder and is less fussy. hazelnut swirl adds depth without being fake. my 'need coffee fast, no drama' order. quick, reliable, hits every time.",moods:['all','tired','focus','cozy']},
+  {store:'dunk',name:'Caramel Iced Coffee',custom:'oat milk · 1 caramel swirl · no extra sugar · light ice',note:"dunkin's caramel is butterier than starbucks — sits differently on dark roast and it's really good. sweet but not syrupy. comfort in a cup, no thinking required.",moods:['all','sweet','cozy','sad','treat']},
+  {store:'dunk',name:'Midnight Roast Iced Coffee',custom:'oat milk · 1 sugar · extra ice',note:"dunkin's most underrated order. dark, smooth, cheap. what you get when you want real coffee with no ceremony. no frills, just function and caffeine.",moods:['all','tired','focus','bold']},
+  {store:'dunk',name:'Iced Matcha Latte',custom:'oat milk · no extra syrup · light ice',note:"lighter and more approachable than starbucks. skip the sugar — oat milk sweetness is enough. good for when you want matcha without making it complicated today.",moods:['all','cozy','focus','sweet']},
+  {store:'dunk',name:'Brown Sugar Oat Iced Latte',custom:'iced · oat milk · brown sugar swirl · light ice',note:"dunkin's version of my sbux ride-or-die. slightly more caramel-y, less shaken, still really good. for when you're at dunkin craving that brown sugar sweetness.",moods:['all','sweet','cozy','tired','treat']},
+  {store:'dunk',name:'Iced Americano',custom:'iced · 3 shots · splash of oat milk · no syrup',note:"for when you mean business and don't need it to taste like a treat. bold, dark, barely sweet. dunkin espresso is strong — this lets you taste it.",moods:['all','tired','focus','bold']},
+  {store:'dunk',name:'Peach Passion Fruit Refresher',custom:'light ice · no added sugar',note:"hot-weather emergency drink. not for when it's just warm — for when you are genuinely melting. fruity, a little floral, actually quenching.",moods:['all','thirsty','hot']},
+  {store:'dunk',name:'Strawberry Dragonfruit Refresher',custom:'coconut milk instead of water · light ice',note:"coconut milk is non-negotiable — it makes it creamy and tropical and way better. tastes like summer made a drink. you're welcome.",moods:['all','thirsty','hot','treat','fancy']},
+  {store:'dunk',name:'Coconut Refresher',custom:'light ice · no extra syrup',note:"understated and clean. beach in a cup with zero fuss. my 'can't decide' default — never disappoints, never overwhelms. just simple and good.",moods:['all','thirsty','hot']},
+  {store:'dunk',name:'Mango Pineapple Refresher',custom:'light ice · coconut milk · no extra sugar',note:"tropical and bright. coconut milk makes it creamy. maximum vacation energy in a cup. get this in the peak of summer without any hesitation.",moods:['all','thirsty','hot','fancy']},
+  {store:'dunk',name:'Butter Pecan Swirl Iced Latte',custom:'oat milk · 1 butter pecan swirl · light ice',note:"dunkin's fall hidden gem. toasty, buttery, not predictable pumpkin. for when you want the actually interesting fall drink at the table.",moods:['all','fall','cozy','sweet','treat']},
+  {store:'dunk',name:'French Vanilla Swirl Iced Latte',custom:'oat milk · 1 pump vanilla swirl · light ice',note:"smooth, creamy, classic. for sweet days when you don't want complicated. also the best intro order if someone's new to dunkin — reliably good.",moods:['all','sweet','cozy','sad','treat']},
+  {store:'dunk',name:'Iced Cappuccino',custom:'iced · oat milk · no syrup · extra foam',note:"frothy, bold, more foam than expected and that's the point. feels more crafted than regular iced coffee. bold with texture and character.",moods:['all','bold','fancy','focus']},
+  {store:'dunk',name:'Signature Caramel Craze Latte',custom:'iced · oat milk · light caramel · skip the whip',note:"skip the whip and drizzle overload — just the base with light caramel. indulgent without overwhelming. feels like dessert but is technically still coffee.",moods:['all','sweet','treat','sad','fancy']},
+  {store:'dunk',name:'Hot Hazelnut Coffee',custom:'oat milk · 1 hazelnut swirl · medium roast',note:"my dunkin hot order. cold weather and slow cozy mornings only. warmer and less sharp than most places. tastes like a slow quiet morning.",moods:['all','cozy','sad','morning']},
+  {store:'dunk',name:'Hot Original Blend with Oat Milk',custom:'oat milk · 1 sugar · no flavoring',note:"when you just want simple honest coffee. no swirl, no syrup. for cold mornings when you don't want to think — coffee that tastes like coffee.",moods:['all','cozy','morning','bold']},
+];
+
+// ═══ FILTER STATE ═══
+let activeMood = 'all';
+let activeStore = 'all';
+
+document.querySelectorAll('.mbtn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.mbtn').forEach(b => b.classList.remove('on'));
+    btn.classList.add('on');
+    activeMood = btn.dataset.mood;
+  });
+});
+document.querySelectorAll('.schip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    document.querySelectorAll('.schip').forEach(c => c.classList.remove('on'));
+    chip.classList.add('on');
+    activeStore = chip.dataset.store;
+  });
+});
+
+function applyFilter() {
+  const area = document.getElementById('resultsArea');
+  const container = document.getElementById('resultCards');
+  const storeLabel = {sbux:'☕ Starbucks', dunk:'🧡 Dunkin\''};
+
+  let filtered = DB.filter(d => {
+    const moodOk = d.moods.includes(activeMood);
+    const storeOk = activeStore === 'all' || d.store === activeStore;
+    return moodOk && storeOk;
+  });
+
+  // shuffle and pick up to 4
+  filtered = filtered.sort(() => Math.random() - 0.45).slice(0, 4);
+
+  if (!filtered.length) {
+    container.innerHTML = `<div class="no-match">hmm nothing matched exactly — but honestly just go with the brown sugar espresso. you won't regret it. 🤎</div>`;
+  } else {
+    container.innerHTML = filtered.map((d, i) => `
+      <div class="rcard" style="animation-delay:${i * 0.09}s">
+        <div class="rcard-store">
+          <svg width="16" height="10" viewBox="0 0 16 10" fill="none"><ellipse cx="4" cy="5" rx="3.6" ry="2.5" fill="#7A3818" opacity=".8"/><ellipse cx="12" cy="5" rx="3.6" ry="2.5" fill="#7A3818" opacity=".8"/><ellipse cx="8" cy="5" rx="1.6" ry="1.6" fill="#9B4A22"/></svg>
+          ${storeLabel[d.store]}
+        </div>
+        <div class="rcard-name">${d.name}</div>
+        <div class="rcard-custom">${d.custom}</div>
+        <div class="rcard-note">${d.note}</div>
+      </div>`).join('');
+  }
+
+  area.classList.add('show');
+  setTimeout(() => area.scrollIntoView({behavior:'smooth', block:'nearest'}), 50);
+}
+
+function switchTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('on'));
+  document.querySelectorAll('.stab').forEach(t => t.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+</script>
+
+
+</body></html>
